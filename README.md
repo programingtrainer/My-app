@@ -1,10 +1,21 @@
-# Foodies Android App
+# Foodies
 
-تطبيق شامل لطلب الطعام باستخدام Kotlin و Jetpack Compose.
+تطبيق طلب طعام بـ Kotlin و Jetpack Compose (Material 3، RTL، وضع داكن).
 
-## المراحل الخمس:
-1. الهيكل الأساسي (MVVM, Hilt, Room)
-2. قسم المطاعم والقائمة (Restaurants & Menu)
-3. السلة وإتمام الطلب (Cart & Checkout)
-4. الملف الشخصي والإعدادات (Profile & Settings)
-5. الاختبارات والتوثيق (Testing & Docs)
+## الحالة الحالية: المرحلة 1 (هيكل شغال)
+- Splash ثم Onboarding ثم تسجيل دخول وإنشاء حساب (بيانات في الذاكرة حاليًا).
+- الرئيسية: قائمة مطاعم مع بحث وفلترة بنوع الأكل، وتفاصيل المطعم مع القائمة.
+- التنقل بـ Navigation Compose، وبيانات تجريبية.
+- GitHub Actions يبني الـ APK (`gradle :app:assembleDebug`).
+
+## الجاي
+2. Room للتخزين المحلي + Hilt، وتحسين المطاعم والقائمة.
+3. السلة وإتمام الطلب وتتبع الحالة.
+4. الملف الشخصي والعناوين والمفضلة والإشعارات.
+5. اختبارات ومراجعة أمان وأداء.
+
+## البناء
+```
+gradle :app:assembleDebug
+```
+المتطلبات: JDK 17 وAndroid SDK 36.
